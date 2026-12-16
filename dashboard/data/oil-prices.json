@@ -1,10 +1,30 @@
 {
-  "updated_at": "2026-12-16T16:45:33.090652Z",
+  "updated_at": "2026-12-16T23:47:36.890187Z",
   "wti": {
     "name": "Crude Oil Prices WTI",
     "interval": "daily",
     "unit": "dollars per barrel",
     "data": [
+      {
+        "date": "2026-12-15",
+        "value": "77.73"
+      },
+      {
+        "date": "2026-12-14",
+        "value": "79.19"
+      },
+      {
+        "date": "2026-12-11",
+        "value": "79"
+      },
+      {
+        "date": "2026-12-10",
+        "value": "83.75"
+      },
+      {
+        "date": "2026-12-09",
+        "value": "83.93"
+      },
       {
         "date": "2026-12-08",
         "value": "84.21"
@@ -42728,6 +42748,26 @@
     "interval": "daily",
     "unit": "dollars per barrel",
     "data": [
+      {
+        "date": "2026-12-15",
+        "value": "83.33"
+      },
+      {
+        "date": "2026-12-14",
+        "value": "84.28"
+      },
+      {
+        "date": "2026-12-11",
+        "value": "84.37"
+      },
+      {
+        "date": "2026-12-10",
+        "value": "90.83"
+      },
+      {
+        "date": "2026-12-09",
+        "value": "95.7"
+      },
       {
         "date": "2026-12-08",
         "value": "101.36"
